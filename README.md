@@ -9,6 +9,7 @@ Tavern Inn is a permissionless daily check-in inn for Gno.land, live on the Onyx
 - **Leaderboard**: https://onyx.testnets.gno.land/r/g1thgwltykmpr78l0z2kara986npnrwm34x5ep3n/tavern_inn:leaderboard
 - **Tavern Quests** (weekly companion realm): https://onyx.testnets.gno.land/r/g1thgwltykmpr78l0z2kara986npnrwm34x5ep3n/tavern_quests
 - Smoke realm (deployment probe): https://onyx.testnets.gno.land/r/g1thgwltykmpr78l0z2kara986npnrwm34x5ep3n/tavern_smoke
+- **Demo video**: https://youtu.be/yFvIEr9LcaA
 
 The demo wallets have checked in daily since 2026-12-06, earning the 7-day Hearthkeeper title and claiming weekly quests at the 20-point tier on Onyx (live check-ins continue at the Hearth link above).
 
